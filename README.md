@@ -1,7 +1,14 @@
-## Hi God, I’m here... 
+## Hi God, I’m here...
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A8C0FF,100:E0C3FC&height=180&section=header&text=Hi%20God%2C%20I'm%20here...&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=lowkey%20building%20random%20stuff%20%7C%20no%20cap&descAlignY=58&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A8C0FF,100:E0C3FC&height=180&section=header&text=yo%2C%20u%20found%20me.&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=lowkey%20building%20random%20stuff%20%7C%20no%20cap&descAlignY=58&descSize=16" width="100%" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3FzNncyczY2YXVqajR4Mmw0MHB3OGYwYXRxMDdzNGo0bTFxOGxkayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/9s8CB9U9fNIsM/giphy.gif" width="220" />
+  <p><sub><i>me, debugging at 3 AM trying not to break prod</i></sub></p>
 </div>
 
 ### tf is this place?
